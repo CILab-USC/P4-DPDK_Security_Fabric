@@ -14,9 +14,6 @@
 <li><a href="https://github.com/CILab-USC/P4-DPDK_Security_Fabric/blob/main/Limiting_the_Impact_of_SYN_Flood_by_Probabilistically_Dropping_Packets.ipynb">Lab 1</a> – 
   Limiting the Impact of SYN Flood by Probabilistically Dropping Packets: This lab introduces the TCP SYN flood attack and provides the steps to implement a P4 program that mitigates the attack. To mitigate this attack, the user will define a policy to drop a percentage of packets when the number of received SYN packets per second exceeds a predefined threshold. </li>
 
-<li><a href="https://github.com/CILab-USC/P4-DPDK_Fabric/blob/main/lab2_P4_programmable_building_blocks_with_the_PNA_architecture.ipynb">Lab 2</a> – 
-  P4 Program Building Blocks with the PNA Architecture: This lab provides guidance to the process of building the P4 coding blocks compatible with the PNA architecture that will be compiled into a DPDK pipeline.</li>
-
 </ul>
 
 <p><strong>Acknowledgements</strong></p>
